@@ -7,7 +7,7 @@
     ],
     "source": "https://github.com/gaiaBuildSystem/syna-linux-drivers.git",
     "ref": {
-        "linux/arm64": "8277f551bd1c8b76f29dc1745171178bd956543c"
+        "linux/arm64": "20320ff64b10f3353aa7db16d07236179a9d7501"
     },
     "hostDeps": [
         "git"
