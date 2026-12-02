@@ -1,0 +1,30 @@
+{
+    "name": "syna-optee-vpu-plugin",
+    "type": "application",
+    "priority": 0,
+    "support": [
+        "linux/arm64"
+    ],
+    "source": "https://github.com/gaiaBuildSystem/syna-tee-optee_dev.git",
+    "ref": {
+        "linux/arm64": "073d3098dfbc299a0eeb23791116d28d033fc173"
+    },
+    "hostDeps": [
+        "git",
+        "make",
+        "gcc-aarch64-linux-gnu",
+        "libc6-dev-arm64-cross"
+    ],
+    "targetDeps": [
+        "tee-supplicant"
+    ],
+    "fetchRecipes": [
+        "fetch.xsh"
+    ],
+    "buildRecipes": [
+        "build.xsh"
+    ],
+    "deployRecipes": [
+        "deploy.xsh"
+    ]
+}
