@@ -7,7 +7,7 @@
         "linux/arm64"
     ],
     "ref": {
-        "linux/arm64": "08979b1ac4266c2e046861d920e1917ed28b58f6"
+        "linux/arm64": "92481adc19b7af3206ce6a37492de9334543de87"
     },
     "afterDeployRecipes": [
         "dtb.xsh"
